@@ -8,4 +8,8 @@
 # print(f"{type(name), type(age), type(salary), type(is_Active), type(none_Type)}")
 
 
-# Type Conversion (Type Casting) - 
+# Type Conversion (Type Casting) - convert one data type into another.
+salary = 13000.00
+
+salary = str(salary)
+print(type(salary))
