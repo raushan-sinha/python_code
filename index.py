@@ -9,7 +9,7 @@
 
 
 # Type Conversion (Type Casting) - convert one data type into another.
-salary = 13000.00
+# salary = 13000.00
 
-salary = str(salary)
-print(type(salary))
+# salary = str(salary)
+# print(type(salary))
