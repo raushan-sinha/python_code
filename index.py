@@ -13,3 +13,31 @@
 
 # salary = str(salary)
 # print(type(salary))
+
+# Check Solutions -
+# price = 99.50
+# print(f"Type of {price} = {type(price)}")
+
+# string = "100"
+# integer = int(string)
+# add = integer + 50
+# print(f"Add: {add}")
+
+# Take input from User -
+# num_1 = int(input("Enter First number: "))
+# num_2 = int(input("Enter Second number: "))
+# sum = num_1 + num_2
+# print(f"Sum of {num_1} & {num_2} is {sum}")
+
+
+# Operators : Arithmetic
+# a = 15
+# b = 4
+
+# print(a + b)
+# print(a - b)
+# print(a * b)
+# print(a / b)
+# print(a // b)
+# print(a % b)
+# print(a**b)
