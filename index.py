@@ -65,3 +65,7 @@
 # is_Student = True
 # is_Engineer = False
 # print(is_Student or is_Engineer)
+
+# NOT -
+# is_Learning = False
+# print(not is_Learning)
