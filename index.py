@@ -41,3 +41,22 @@
 # print(a // b)
 # print(a % b)
 # print(a**b)
+
+# Assignment Operators -
+# x = 10
+
+# x += 5
+# x -= 5
+# x *= 5
+# x /= 5
+# x //= 5
+# x %= 5
+# x **= 5
+
+# print(x)
+
+
+# Logical Operators - AND
+age = 18
+has_id = True
+print(age <= 23 and has_id == True)
