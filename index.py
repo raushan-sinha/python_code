@@ -69,3 +69,10 @@
 # NOT -
 # is_Learning = False
 # print(not is_Learning)
+
+
+# Membership Operators -
+# name = ["Justin", "Stephen", "James"]
+# print("Justin" in name)
+# print("David" not in name)
+# print("Tony" in name)
