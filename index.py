@@ -57,6 +57,6 @@
 
 
 # Logical Operators - AND
-age = 18
-has_id = True
-print(age <= 23 and has_id == True)
+# age = 18
+# has_id = True
+# print(age <= 23 and has_id == True)
