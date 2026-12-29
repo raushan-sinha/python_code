@@ -60,3 +60,8 @@
 # age = 18
 # has_id = True
 # print(age <= 23 and has_id == True)
+
+# OR -
+# is_Student = True
+# is_Engineer = False
+# print(is_Student or is_Engineer)
