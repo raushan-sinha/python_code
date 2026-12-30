@@ -111,3 +111,12 @@
 #     print("Sending prompt to AI...")
 # else:
 #     print("Empty Prompt!")
+
+
+# Check whether a number is even or odd using the modulus operator -
+# number = int(input("Input a Positive number: "))
+
+# if number % 2 == 0:
+#     print("Even number")
+# else:
+#     print("Odd number")
