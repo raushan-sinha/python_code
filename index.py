@@ -76,3 +76,29 @@
 # print("Justin" in name)
 # print("David" not in name)
 # print("Tony" in name)
+
+
+# Practical Project: Simple Calculator -
+print("-------Simple Calculator-------")
+print("\n")
+
+num_1 = float(input("Enter First number: "))
+num_2 = float(input("Enter Second number: "))
+
+operator = input("Choose Operator: +, -, *, /: ").strip()
+
+# Switch case -
+match operator:
+    case "+":
+        print(f"Addition: {num_1 + num_2}")
+    case "-":
+        print(f"Subtraction: {num_1 - num_2}")
+    case "*":
+        print(f"Multiplication: {num_1 * num_2}")
+    case "/":
+        if num_2 == 0:
+            print("Invalid number!")
+        else:
+            print(f"Division: {num_1 / num_2}")
+    case _:
+        print("Invalid Operator!")
