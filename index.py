@@ -102,3 +102,12 @@
 #             print(f"Division: {num_1 / num_2}")
 #     case _:
 #         print("Invalid Operator!")
+
+
+# Imagine a user sends a prompt to an AI chatbot -
+# user_prompt = input("Ask something: ")
+
+# if user_prompt != "":
+#     print("Sending prompt to AI...")
+# else:
+#     print("Empty Prompt!")
