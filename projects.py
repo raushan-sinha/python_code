@@ -18,3 +18,12 @@
 # else:
 #     print("Incorrect PIN")
 
+
+# todo => Ask the user to enter their age. Check whether they are eligible to vote (18 or above).
+# user_name = str(input("Enter your name: "))
+# user_age = int(input("Enter Age: "))
+
+# if user_age >= 18:
+#     print("User is eligible to Vote")
+# else:
+#     print("User is not eligible to Vote")
